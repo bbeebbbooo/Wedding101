@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Wedding Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell" aria-label="Animated wedding invitation">
+      <section class="loading-screen" aria-label="Loading">
+        <div class="loading-text">Loading</div>
+      </section>
+
+      <div class="page-background" aria-hidden="true"></div>
+
+      <section class="envelope-scene" aria-label="Closed invitation envelope">
+        <div class="envelope-frame">
+          <div
+            class="envelope-photo"
+            role="img"
+            aria-label="Luxury black envelope with gold wax seal"
+          >
+            <div class="envelope-text">
+              <p>Together with our families,</p>
+              <p>we would be blessed by your presence</p>
+            </div>
+            <button
+              class="wax-hit-area"
+              type="button"
+              aria-label="Open Wedding Invitation"
+              title="Open invitation"
+            ></button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="invitation-reveal"
+        aria-label="Wedding invitation details"
+      >
+        <video
+          id="second-page-video"
+          class="details-background-video"
+          preload="auto"
+          autoplay
+          muted
+          loop
+          playsinline
+          webkit-playsinline
+          poster="aria-hidden"
+          ="true"
+        >
+          <source
+            src="videos/wedding-background-25-end-mobile.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="details-animated-background" aria-hidden="true"></div>
+
+        <button class="back-button" type="button" aria-label="Back to envelope">
+          <span aria-hidden="true">←</span>
+          Back
+        </button>
+
+        <button
+          class="music-button is-paused"
+          type="button"
+          aria-label="Play or pause music"
+          title="Play or pause music"
+        >
+          <span aria-hidden="true">♪</span>
+        </button>
+
+        <div class="story-page" aria-label="Scrollable wedding story">
+          <section
+            class="story-section story-hero"
+            aria-label="Couple introduction section"
+          >
+            <span
+              class="corner-vine corner-vine-left"
+              aria-hidden="true"
+            ></span>
+            <span
+              class="corner-vine corner-vine-right"
+              aria-hidden="true"
+            ></span>
+            <span
+              class="hero-side-circle hero-side-circle-left"
+              aria-hidden="true"
+            ></span>
+            <span
+              class="hero-side-circle hero-side-circle-right"
+              aria-hidden="true"
+            ></span>
+            <span class="hero-house" aria-hidden="true"></span>
+
+            <div class="section-inner hero-inner">
+              <p class="section-kicker">We Are Getting Married</p>
+              <div class="section-divider" aria-hidden="true"></div>
+
+              <div class="hero-names">
+                <h1>Ahmed</h1>
+                <p>&amp;</p>
+                <h1>Haidy</h1>
+              </div>
+
+              <div class="section-divider" aria-hidden="true"></div>
+              <p class="hero-date">17 M A Y 2 0 2 6</p>
+              <p class="hero-place">Madinty, CAIRO</p>
+
+              <div class="scroll-cue" aria-hidden="true">
+                <span>Scroll</span>
+                <i></i>
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="story-section story-schedule"
+            aria-label="Wedding day schedule section"
+          >
+            <div class="section-inner content-inner">
+              <p class="section-label">THE DAY</p>
+              <h2 class="section-title">Program of the Day</h2>
+              <p class="section-subtitle">Here is what we prepared for you</p>
+
+              <div class="heart-divider" aria-hidden="true">
+                <span></span><b>♥</b><span></span>
+              </div>
+
+              <div class="schedule-list">
+                <article class="schedule-card">
+                  <div class="schedule-icon">🕊️</div>
+                  <div class="schedule-copy">
+                    <h3>Guests Arrival</h3>
+                    <p>Welcome and greeting</p>
+                  </div>
+                  <div class="schedule-time">6:30</div>
+                </article>
+
+                <article class="schedule-card">
+                  <div class="schedule-icon">💍</div>
+                  <div class="schedule-copy">
+                    <h3>Ceremony</h3>
+                    <p>Wedding vows</p>
+                  </div>
+                  <div class="schedule-time">7:00</div>
+                </article>
+
+                <article class="schedule-card">
+                  <div class="schedule-icon">🍽️</div>
+                  <div class="schedule-copy">
+                    <h3>Dinner</h3>
+                    <p>A shared moment together</p>
+                  </div>
+                  <div class="schedule-time">8:30</div>
+                </article>
+
+                <article class="schedule-card">
+                  <div class="schedule-icon">✨</div>
+                  <div class="schedule-copy">
+                    <h3>Party</h3>
+                    <p>Let’s dance!</p>
+                  </div>
+                  <div class="schedule-time">9:30</div>
+                </article>
+
+                <article class="schedule-card">
+                  <div class="schedule-icon">🌙</div>
+                  <div class="schedule-copy">
+                    <h3>Farewell</h3>
+                    <p>See you soon</p>
+                  </div>
+                  <div class="schedule-time">12:00</div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="story-section story-details"
+            aria-label="Event details section"
+          >
+            <div class="section-inner content-inner">
+              <p class="section-label">THE PLACE</p>
+              <h2 class="section-title">Event Details</h2>
+
+              <div class="heart-divider" aria-hidden="true">
+                <span></span><b>♥</b><span></span>
+              </div>
+
+              <article class="details-panel">
+                <p class="details-panel-kicker">Wedding Ceremony</p>
+
+                <div class="details-line">
+                  <span class="details-icon">🕖</span><span>7:00 PM</span>
+                </div>
+                <div class="details-line">
+                  <span class="details-icon">📍</span
+                  ><a
+                    class="details-link"
+                    href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Regency+Hotel+Madinaty+Cairo"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Royal Regencey Hotel</a
+                  >
+                </div>
+                <div class="details-line">
+                  <span class="details-icon">📅</span
+                  ><span>17th of May 2026</span>
+                </div>
+                <p class="details-address">Madinty, Cairo</p>
+              </article>
+            </div>
+          </section>
+
+          <section
+            class="story-section story-map"
+            aria-label="Google Maps section"
+          >
+            <div class="section-inner content-inner map-inner">
+              <article class="map-card">
+                <a
+                  class="map-visual"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Regency+Hotel+Madinaty+Cairo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Royal Regencey Hotel in Google Maps"
+                >
+                  <span
+                    class="map-grid-line map-grid-line-left"
+                    aria-hidden="true"
+                  ></span>
+                  <span
+                    class="map-grid-line map-grid-line-right"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="map-road map-road-one" aria-hidden="true"></span>
+                  <span class="map-road map-road-two" aria-hidden="true"></span>
+                  <span class="map-pin" aria-hidden="true">📍</span>
+                </a>
+
+                <div class="map-card-body">
+                  <h3>Royal Regencey Hotel</h3>
+                  <p>Madinty, Cairo</p>
+                  <a
+                    class="maps-open-button"
+                    href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Regency+Hotel+Madinaty+Cairo"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open in Google Maps
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <div class="music-note" role="status" aria-live="polite">
+          The video starts from 0:25 and plays to the end. Sound starts when you
+          open the invitation; if a mobile browser blocks sound, tap the music
+          button once.
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

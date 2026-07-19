@@ -72,7 +72,7 @@ body.is-loaded .loading-screen {
   z-index: 0;
   background:
     linear-gradient(rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.08)),
-    url("images/white-background.jpg") center/cover no-repeat;
+    url("white-background.jpg") center/cover no-repeat;
 }
 .page-background::after {
   content: "";
@@ -120,7 +120,7 @@ body.is-opened .envelope-scene {
   height: 100%;
   border-radius: 9px;
   overflow: hidden;
-  background: url("images/clean-envelope.jpg") center/cover no-repeat;
+  background: url("clean-envelope.jpg") center/cover no-repeat;
   box-shadow:
     0 32px 82px rgba(0, 0, 0, 0.24),
     0 10px 28px rgba(0, 0, 0, 0.14);
@@ -286,7 +286,7 @@ body.is-opened .invitation-reveal {
   z-index: 0;
   background:
     linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.12)),
-    url("images/white-background.jpg") center/cover no-repeat;
+    url("white-background.jpg") center/cover no-repeat;
   transform: scale(1.04);
   animation: backgroundBreath 16s ease-in-out infinite alternate;
 }
@@ -1065,7 +1065,7 @@ body.is-opened .invitation-reveal {
 .details-animated-background {
   background:
     linear-gradient(rgba(255, 255, 255, 0.24), rgba(255, 249, 245, 0.3)),
-    url("images/white-background.jpg") center/cover no-repeat;
+    url("white-background.jpg") center/cover no-repeat;
 }
 
 .details-animated-background::before {
